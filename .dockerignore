@@ -1,0 +1,16 @@
+build/
+managed_components/
+.firebase/
+.vscode/
+assets/
+main/
+ai_voice/dataset/
+ai_voice/tts_models/
+ai_voice/models/
+ai_voice/__pycache__/
+ai_voice/custom_display/
+*.bin
+*.elf
+*.map
+*.pt
+*.log

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "author": "Hua Khanh Duy",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-c3-devkitm-1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "relay1",
+      "top": 40,
+      "left": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "lamp1",
+      "top": -40,
+      "left": 330,
+      "attrs": { "color": "yellow", "label": "Den AC (mo phong)" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 30,
+      "left": 330,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "esp:5V", "relay1:VCC", "red", [ "h20" ] ],
+    [ "esp:GND.2", "relay1:GND", "black", [ "h20" ] ],
+    [ "esp:4", "relay1:IN", "blue", [ "h30" ] ],
+    [ "esp:5V", "relay1:NO", "red", [ "v-20" ] ],
+    [ "relay1:COM", "r1:1", "orange", [ "h20" ] ],
+    [ "r1:2", "lamp1:A", "orange", [ "v0" ] ],
+    [ "lamp1:C", "esp:GND.2", "black", [ "v80" ] ]
+  ],
+  "dependencies": {}
+}

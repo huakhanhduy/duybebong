@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "fullterlab102"
+  },
+  "targets": {
+    "fullterlab102": {
+      "hosting": {
+        "ex01-voice": [
+          "huakhanhduy-ex01-voice"
+        ]
+      }
+    }
+  }
+}

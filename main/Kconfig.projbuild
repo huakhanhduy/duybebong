@@ -1,0 +1,10 @@
+menu "Example Configuration"
+
+    config EXAMPLE_PROV_MGR_MAX_RETRY_CNT
+        int "Max retries before reseting provisioning state machine"
+        default 5
+        help
+            Set the Maximum retry to avoid reconnecting to an inexistent AP or if credentials
+            are misconfigured.
+
+endmenu

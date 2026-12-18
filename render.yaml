@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: ex01-dybebong-ai
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    envVars:
+      - key: EX01_CLOUD_MODE
+        value: "1"
+      - key: EX01_USE_ONNX
+        value: "1"
+      - key: EX01_ANNOUNCE_CLOUD_MQTT
+        value: "1"

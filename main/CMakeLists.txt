@@ -1,0 +1,23 @@
+idf_component_register(
+    SRCS
+        "app_main.c"
+        "audio_dsp.c"
+        "net_stream.c"
+        "mic_inmp441.c"
+        "speaker_max98357.c"
+        "lcd_st7789.c"
+    INCLUDE_DIRS "."
+    EMBED_FILES
+        "chibi/happy.jpg"
+        "chibi/listening.jpg"
+        "chibi/lamp_on.jpg"
+        "chibi/lamp_off.jpg"
+        "chibi/comfort.jpg"
+        "chibi/sad.jpg"
+        "chibi/love.jpg"
+        "chibi/laugh.jpg"
+        "chibi/sleepy.jpg"
+        "chibi/hungry.jpg"
+        "chibi/thinking.jpg"
+        "chibi/confused.jpg"
+)

@@ -1,0 +1,15 @@
+# ESP-IDF build & local heavy datasets (khong day len GitHub khi deploy Render Cloud)
+build/
+managed_components/
+.firebase/
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+ai_voice/dataset/
+ai_voice/tts_models/
+ai_voice/models/*.pt
+ai_voice/custom_display/
+ai_voice/comfort_song.mp3
+assets/chibi_hd/
+sdkconfig.old
